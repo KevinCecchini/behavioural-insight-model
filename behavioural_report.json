@@ -1,0 +1,32 @@
+{
+    "face_kpi": {
+        "stress": 55,
+        "confidence": 48,
+        "engagement": 72,
+        "fatigue": 23,
+        "micro_emotion": "fear"
+    },
+    "text_kpi": {
+        "sentiment_label": "NEGATIVE",
+        "sentiment_score": 0.9682908654212952,
+        "emotion_label": "fear",
+        "emotion_score": 0.5583176016807556,
+        "toxicity_label": "toxic",
+        "toxicity_score": 0.0005534162628464401,
+        "linguistic_confidence": 76.33042335510254,
+        "uncertainty_score": 20,
+        "stress_linguistico": 40,
+        "positivity": 3.1709134578704834
+    },
+    "fusion": {
+        "multimodal_stress": 49.0,
+        "multimodal_confidence": 62.16521167755127,
+        "emotional_coherence": 1.0,
+        "behavioural_insight_score": 66.38260583877563
+    },
+    "summary": {
+        "overall_confidence": 62.16521167755127,
+        "overall_stress": 49.0,
+        "behavioural_insight_score": 66.38260583877563
+    }
+}
